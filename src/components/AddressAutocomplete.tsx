@@ -71,7 +71,6 @@ export default function AddressAutocomplete({ value, onChange }: Props) {
                                         ? 'bg-blue-50 cursor-pointer p-2 text-sm'
                                         : 'bg-white cursor-pointer p-2 text-sm';
                                     return (
-                                        // @ts-expect-error react-places-autocomplete types
                                         <div
                                             {...getSuggestionItemProps(suggestion, {
                                                 className,
